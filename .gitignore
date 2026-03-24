@@ -1,0 +1,51 @@
+# Saliency tensors (large; regenerate or download separately)
+muse_vp/salxyz/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+*.egg-info/
+.eggs/
+dist/
+build/
+.ipynb_checkpoints/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- ML runs & outputs ---
+runs/
+results/
+logs/
+wandb/
+*.tfevents*
+
+# --- Checkpoints & model weights (optional: uncomment if you never commit weights) ---
+# *.pt
+# *.pth
+# *.ckpt
+
+# --- Local / derived data (large) ---
+processed_data/
+muse_vp/processed_data/
+
+# --- Heavy bundled tools ---
+tools/ffmpeg*/
+
+# --- Misc ---
+*.log
+coverage.xml
+.pytest_cache/
+.mypy_cache/
